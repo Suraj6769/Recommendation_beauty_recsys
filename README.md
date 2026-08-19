@@ -4,8 +4,9 @@ A two-stage recommender for beauty and personal care: multi-source retrieval, a
 learned ranker, diversity re-ranking, and a per-item explanation derived from the
 ranker's own feature attributions.
 
-**Live demo:** _add your deployment URL here_
-**API docs:** `/docs` on the deployed host
+**Live demo:** https://recommendation-beauty-recsys.onrender.com/
+**API docs:** https://recommendation-beauty-recsys.onrender.com/docs
+**Health check:** https://recommendation-beauty-recsys.onrender.com/api/health
 
 ---
 
