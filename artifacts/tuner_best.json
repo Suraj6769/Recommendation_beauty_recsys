@@ -1,0 +1,8 @@
+{
+  "learning_rate": 0.023316599820888347,
+  "num_leaves": 79,
+  "min_data_in_leaf": 155,
+  "feature_fraction": 0.805804015995388,
+  "bagging_fraction": 0.5390766983050703,
+  "n_estimators": 1693
+}

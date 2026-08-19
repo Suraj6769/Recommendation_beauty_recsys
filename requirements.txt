@@ -1,0 +1,25 @@
+# Core numerics
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+pyarrow>=14.0
+
+# Ranking model
+lightgbm>=4.1
+
+# Serving
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.6
+
+# Tests
+pytest>=8.0
+httpx>=0.27
+
+# Hyperparameter tuning
+optuna>=3.0
+
+# Optional: swap the content tower to dense embeddings.
+# Set MODEL.content_backend = "sbert" in src/config.py after installing.
+# sentence-transformers>=2.5

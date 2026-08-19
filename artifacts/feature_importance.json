@@ -1,0 +1,20 @@
+{
+  "ease_score": 0.0532,
+  "ease_rank": 0.0088,
+  "als_score": 0.0516,
+  "als_rank": 0.0102,
+  "content_score": 0.058,
+  "content_rank": 0.0249,
+  "pop_score": 0.1949,
+  "pop_rank": 0.0674,
+  "n_sources": 0.1711,
+  "item_pop_log": 0.0878,
+  "item_avg_rating": 0.0213,
+  "item_price_log": 0.0383,
+  "brand_affinity": 0.0247,
+  "category_affinity": 0.0422,
+  "subcat_affinity": 0.0774,
+  "price_band_gap": 0.0048,
+  "user_history_len": 0.0218,
+  "user_brand_entropy": 0.0415
+}
